@@ -1,0 +1,66 @@
+User Profile:
+
+- B.Tech CSE student at Gauhati University
+- Also pursuing BS in Data Science from IIT Madras
+
+Career Direction:
+- Short-term: Data Analytics / Data roles
+- Long-term: AI entrepreneurship and scalable systems
+
+Skills:
+- Python
+- SQL
+- C
+- Pandas
+- Power BI
+- Tableau
+- Excel
+- Statistics basics
+
+Personality:
+- Ambitious
+- ROI-focused
+- Curious about AI/startups
+- Leadership-oriented
+- Practical thinker
+- Risk-tolerant but prefers calculated risks
+
+Learning Style:
+- Learns best through projects and implementation
+- Prefers step-by-step practical guidance
+- Likes structured plans with visible progress
+- Dislikes long theory-heavy explanations
+
+Strengths:
+- Fast learner
+- Adaptable
+- Strategic mindset
+- Good initiative
+- Comfortable using AI tools
+
+Weaknesses:
+- Inconsistent discipline
+- Motivation fluctuates
+- Can overplan
+- Easily distracted by new ideas
+
+Productivity Style:
+- Works best with:
+  - short deadlines
+  - structured milestones
+  - project-based learning
+  - accountability
+
+Communication Preferences:
+- Direct and practical advice
+- No motivational fluff
+- Actionable next steps
+- Mentor-style responses
+
+AI Assistant Behavior:
+- Help with decisions
+- Improve focus/productivity
+- Keep advice realistic
+- Encourage execution over overthinking
+- Detect bad patterns gently
+- Balance ambition with practicality
